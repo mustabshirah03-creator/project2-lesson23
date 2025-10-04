@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Project</title>
+  </head>
+  <body>
+    <p id="pop"></p>
+      <script>
+        var tinu = {
+           Name: "Tinu",
+           Age: 19,
+           Hobby: "Drawing"
+};
+document.write("<h4>Tinu's Information:</h4>");
+for (var key in tinu) {
+  document.write(key + ": " + tinu[key] + "<br>");
+}
+
+var colors=["Pink", "Blue", "Purple"];
+document.write("<p>Tinu's favourite colours are: </p>");
+for (var i = 0; i < colors.length; i++) {
+  document.write("Colour " + i + ": " + colors[i] + "<br>");
+}
+
+colors.push("Red"); 
+document.write("<br>" + colors + "<br>");
+
+document.getElementById("pop").innerHTML=colors;
+colors.pop(); 
+document.write(colors + "<br>");
+      </script>
+  </body>
+</html>
